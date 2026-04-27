@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4C8A09002F994F7A002073B1 /* SlidingToggleButton in Frameworks */ = {isa = PBXBuildFile; productRef = 4C8A08FF2F994F7A002073B1 /* SlidingToggleButton */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		4C1BBA9C2F96214A005491DB /* SambelTeriApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SambelTeriApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C81E1812F969BC700255F93 /* SambelTeriApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SambelTeriApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4C8A08F92F98B479002073B1 /* Exceptions for "SambelTeriApp" folder in "SambelTeriApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4C1BBA9B2F96214A005491DB /* SambelTeriApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4C1BBA9E2F96214A005491DB /* SambelTeriApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4C8A08F92F98B479002073B1 /* Exceptions for "SambelTeriApp" folder in "SambelTeriApp" target */,
+			);
 			path = SambelTeriApp;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4C8A09002F994F7A002073B1 /* SlidingToggleButton in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,16 +51,8 @@
 			isa = PBXGroup;
 			children = (
 				4C1BBA9E2F96214A005491DB /* SambelTeriApp */,
-				4C1BBA9D2F96214A005491DB /* Products */,
+				4C81E1812F969BC700255F93 /* SambelTeriApp.app */,
 			);
-			sourceTree = "<group>";
-		};
-		4C1BBA9D2F96214A005491DB /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				4C1BBA9C2F96214A005491DB /* SambelTeriApp.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,9 +75,10 @@
 			);
 			name = SambelTeriApp;
 			packageProductDependencies = (
+				4C8A08FF2F994F7A002073B1 /* SlidingToggleButton */,
 			);
 			productName = SambelTeriApp;
-			productReference = 4C1BBA9C2F96214A005491DB /* SambelTeriApp.app */;
+			productReference = 4C81E1812F969BC700255F93 /* SambelTeriApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -94,8 +105,11 @@
 			);
 			mainGroup = 4C1BBA932F96214A005491DB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4C8A08FE2F994F7A002073B1 /* XCRemoteSwiftPackageReference "SlidingToggleButton" */,
+			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 4C1BBA9D2F96214A005491DB /* Products */;
+			productRefGroup = 4C1BBA932F96214A005491DB;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -251,8 +265,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K39QVFTK2A;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SambelTeriApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -282,8 +298,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K39QVFTK2A;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SambelTeriApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -328,6 +346,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4C8A08FE2F994F7A002073B1 /* XCRemoteSwiftPackageReference "SlidingToggleButton" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/TahaTesser/SlidingToggleButton.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4C8A08FF2F994F7A002073B1 /* SlidingToggleButton */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C8A08FE2F994F7A002073B1 /* XCRemoteSwiftPackageReference "SlidingToggleButton" */;
+			productName = SlidingToggleButton;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4C1BBA942F96214A005491DB /* Project object */;
 }

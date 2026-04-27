@@ -11,7 +11,7 @@ import SwiftUI
 struct SambelTeriAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CharacterPickView()
         }
     }
 }

@@ -1,6 +1,7 @@
 {
-  "colors" : [
+  "data" : [
     {
+      "filename" : "FjallaOne-Regular.ttf",
       "idiom" : "universal"
     }
   ],

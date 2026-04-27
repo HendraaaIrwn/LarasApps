@@ -1,0 +1,15 @@
+{
+  "originHash" : "f561da80a0c095e9e0c77379d13d4ae866b21f33020cd5b445568e14f481d665",
+  "pins" : [
+    {
+      "identity" : "slidingtogglebutton",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/TahaTesser/SlidingToggleButton.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "c139eb8ce99040548dd767be39de3998acc3ddd9"
+      }
+    }
+  ],
+  "version" : 3
+}
